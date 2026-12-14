@@ -1,0 +1,174 @@
+{
+  "GEO": {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "region": "LATAM",
+    "tier": "Tier-2",
+    "currency": {
+      "code": "BRL",
+      "symbol": "R$",
+      "name": "Brazilian Real"
+    },
+    "timezones": [
+      "America/Sao_Paulo"
+    ],
+    "utc_offset_primary": "UTC-3",
+    "regulation": {
+      "status": "Regulated",
+      "local_license_available": true,
+      "regulator_name": "Secretaria de Prêmios e Apostas (SPA/MF)",
+      "legal_gambling_age": 18,
+      "tax_ggr_percent": 13.0
+    },
+    "payments": {
+      "top_methods": [
+        "PIX",
+        "PicPay",
+        "Pay4Fun"
+      ],
+      "crypto_allowed": false,
+      "credit_cards_allowed": false
+    },
+    "localization": {
+      "primary_language": "pt-BR",
+      "popular_verticals": [
+        "Crash Games",
+        "Slots",
+        "Sportsbook (Football)"
+      ]
+    },
+    "marketing_notes": ".bet.br domain mandatory for licensed operators; strict ban on credit card deposits and sign-up bonuses."
+  },
+  "PROVIDERS": {
+    "total_providers": 142,
+    "providers": [
+      {
+        "provider_id": "1click-games",
+        "name": "1Click Games",
+        "name_ru": "1Click Games",
+        "entry_type": "provider_brand_or_software_system",
+        "website_slug": "1click-games",
+        "source_url": "https://2wpower.com/en/gamessystem/1click-games",
+        "profile_url": "https://2wpower.com/en/gamessystem/1click-games",
+        "profile_url_ru": "https://2wpower.com/gamessystem/1click-games",
+        "logo_url": "https://2wpower.com/public/upload/gamessystems/1click_games_casino_software_buy_a_multilingual_solution_16607267775092_image_home.svg?v=1",
+        "catalog_card_positions_en": [
+          40
+        ],
+        "catalog_card_positions_ru": [
+          40
+        ],
+        "listing_checked_at": "2026-11-13T05:33:25.382837+00:00",
+        "profile_check": {
+          "http_status": 200,
+          "final_url": "https://2wpower.com/en/gamessystem/1click-games",
+          "checked_at": "2026-11-13T05:36:20.452495+00:00"
+        }
+      }
+    ]
+  },
+  "CATALOG": {
+    "schema_version": "1.0.0",
+    "generated_at": "2026-11-13T05:39:40.240679+00:00",
+    "publisher": {
+      "name": "2WinPower",
+      "website": "https://2wpower.com/en"
+    },
+    "source_catalogs": [
+      "https://2wpower.com/en/gamessystems"
+    ],
+    "source_sitemap": "https://2wpower.com/sitemap.xml",
+    "scope": "All distinct named entries observed in the website provider catalog. Provider, brand, legacy-system and product names are preserved; they are not a count of distinct licensed legal entities.",
+    "coverage": {
+      "declared_site_counter_en": 148,
+      "declared_site_counter_ru": 148,
+      "observed_cards_en": 147,
+      "observed_cards_ru": 147,
+      "distinct_named_entries": 145,
+      "provider_brand_or_system_entries": 142,
+      "game_categories_excluded_from_providers": 3,
+      "duplicate_cards_collapsed": 2,
+      "distinct_english_profile_urls": 138,
+      "english_sitemap_profile_urls": 138,
+      "sitemap_and_listing_profile_urls_match": true,
+      "declared_counter_exceeds_observed_cards_by": 1
+    },
+    "data_policy": {
+      "missing_profile_urls": "null when the website card links to javascript:void(0). No URLs are invented.",
+      "unverified_business_fields": "Foundation year, headquarters, licenses, game counts, verticals and flagship games are not fabricated or carried over from the unverified sample API.",
+      "geographic_availability": "Website listing does not establish availability, licensing or legality in RU or any other jurisdiction.",
+      "language": "name_ru is a label from the Russian-language website, not a country-availability flag.",
+      "freshness": "checked_at timestamps verify collection/link access, not the current legal status or licensing of a provider."
+    },
+    "total_entries": 145,
+    "entries": [
+      {
+        "provider_id": "1click-games",
+        "name": "1Click Games",
+        "name_ru": "1Click Games",
+        "entry_type": "provider_brand_or_software_system",
+        "website_slug": "1click-games",
+        "source_url": "https://2wpower.com/en/gamessystem/1click-games",
+        "profile_url": "https://2wpower.com/en/gamessystem/1click-games",
+        "profile_url_ru": "https://2wpower.com/gamessystem/1click-games",
+        "logo_url": "https://2wpower.com/public/upload/gamessystems/1click_games_casino_software_buy_a_multilingual_solution_16607267775092_image_home.svg?v=1",
+        "catalog_card_positions_en": [
+          40
+        ],
+        "catalog_card_positions_ru": [
+          40
+        ],
+        "listing_checked_at": "2026-11-13T05:33:25.382837+00:00",
+        "profile_check": {
+          "http_status": 200,
+          "final_url": "https://2wpower.com/en/gamessystem/1click-games",
+          "checked_at": "2026-11-13T05:36:20.452495+00:00"
+        }
+      }
+    ]
+  },
+  "SEARCH": {
+    "query": "Sweet Bonanza",
+    "total_results": 2,
+    "items": [
+      {
+        "game_id": "pragmatic-sweet-bonanza",
+        "title": "Sweet Bonanza",
+        "slug": "sweet-bonanza",
+        "provider": {
+          "id": "pragmatic-play",
+          "name": "Pragmatic Play"
+        },
+        "category": "Video Slots",
+        "mechanics": "Pay Anywhere / Tumbling Reels",
+        "grid_layout": "6x5",
+        "rtp_default_percent": 96.48,
+        "rtp_ranges_available": true,
+        "volatility": "Medium-High",
+        "max_win_multiplier": 21100,
+        "min_bet_usd": 0.2,
+        "max_bet_usd": 125.0,
+        "release_date": "2019-06-27",
+        "features": [
+          "Free Spins",
+          "Multiplier Bombs",
+          "Bonus Buy",
+          "Ante Bet"
+        ],
+        "themes": [
+          "Sweets",
+          "Fruits"
+        ],
+        "mobile_optimized": true
+      }
+    ]
+  },
+  "WAGERING": {
+    "wagering_type": "bonus_only",
+    "total_turnover_required": 3500.0,
+    "house_edge_percent": 3.8,
+    "expected_theoretical_ggr": 133.0,
+    "player_expected_value_ev": -33.0,
+    "is_profitable_for_operator": true
+  }
+}
