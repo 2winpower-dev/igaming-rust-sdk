@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "igaming-market-sdk: Rust SDK for the 2WinPower iGaming Market and Game Directory API"
+message: "If you use this software or API client in research or analytics workflows, please cite it using these metadata."
+type: software
+authors:
+  - name: "2WinPower Engineering Team"
+    email: "dev@2wpower.com"
+    website: "https://2wpower.com"
+abstract: >-
+  Typed synchronous Rust client for the public 2WinPower iGaming
+  Market and Game Directory API. Provides programmatic access to
+  jurisdiction profiles, provider records, game catalogs, game
+  search, theoretical wagering calculations, and country-level
+  compliance reports. Calculations are performed by the remote API.
+  Regulatory information and calculation results are informational
+  and require independent verification.
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+url: "https://api.2wpower.com/"
+repository-code: "https://github.com/2winpower-dev/igaming-rust-sdk"
+repository-artifact: "https://crates.io/crates/igaming-market-sdk/1.0.0"
+keywords:
+  - igaming
+  - regtech
+  - compliance
+  - payments
+  - open-data
+  - rust-sdk
+  - rest-api
+  - wagering
+  - expected-value
+  - regulatory-data
